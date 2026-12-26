@@ -1,3 +1,9 @@
+# Portfolio adaptation: scoped MCP knowledge retrieval
+
+This is a fork of the official MCP quickstart examples, retained with their original history and license. New, AI-assisted learning extension: [Scoped Knowledge Retrieval Lab](./knowledge-server-python). It provides a real Python MCP stdio server with deterministic, tenant-scoped synthetic retrieval, citation lookup, abstention, and protocol tests. No production data or cloud services are used. The upstream README follows unchanged.
+
+---
+
 # MCP Quickstart Resources
 
 Example servers and clients for the [Model Context Protocol](https://modelcontextprotocol.io) (MCP), in five languages. These are companion examples for two official tutorials:
